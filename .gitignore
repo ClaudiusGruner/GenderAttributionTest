@@ -1,0 +1,14 @@
+deu_mixed-typical_2011_30K/*
+H_sim.pt
+noun_distribution_v1.pt
+noun_distribution_oscar.pt
+noun_distribution.pt
+sentences_for_analysis_oscar_legacy.txt
+sentences_for_analysis_v1.txt
+sentences_for_analysis.txt
+simulated_noun_distribution_v1.pt
+Test.ipynb
+tmp.txt
+token_tree_K2.pkl
+de-extract.jsonl
+NounProbabilityEval local.ipynb
